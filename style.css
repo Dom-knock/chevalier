@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #1b1720 0%, #241d2b 100%);
+    color: #f5f1ff;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+header {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    color: #f8e7b0;
+    text-shadow: 0 0 10px rgba(248, 231, 176, 0.25);
+}
+
+/* STRUCTURE PRINCIPALE */
+.jeu {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.panneau,
+.arene {
+    flex: 1;
+    background: rgba(45, 38, 51, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    min-height: 780px;
+}
+
+/* PANNEAU DE CONTROLE */
+.titre-section {
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+    color: #f8e7b0;
+    border-bottom: 2px solid rgba(248, 231, 176, 0.15);
+    padding-bottom: 10px;
+}
+
+.formulaire-heros {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.champ label {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #f3eefe;
+}
+
+.champ input,
+.champ select {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+.champ input[type="text"],
+.champ select {
+    background: #f6f3ff;
+    color: #201827;
+}
+
+.champ input[type="range"] {
+    padding: 0;
+    accent-color: #a855f7;
+}
+
+.champ input[type="color"] {
+    width: 100%;
+    height: 50px;
+    padding: 4px;
+    background: #f6f3ff;
+    cursor: pointer;
+}
+
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+#valeur-puissance {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 5px;
+    background: #4b3565;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+#erreur-nom {
+    min-height: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #ff7b7b;
+}
+
+/* BOUTONS */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #8b1e1e 0%, #c0392b 100%);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 18px rgba(139, 30, 30, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.96;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ARENE */
+.arene {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+#nom-affiche-heros {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #f8e7b0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(248, 231, 176, 0.15);
+}
+
+/* BLOC HERO */
+.zone-heros {
+    flex: 1;
+    min-height: 300px;
+    padding: 24px;
+    background: linear-gradient(180deg, #3a3144 0%, #31283a 100%);
+    border-radius: 16px;
+    box-shadow: 0 0 20px #8000ff;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.equipement-gauche,
+.equipement-droite {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-centre {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#image-heros {
+    width: 190px;
+    max-width: 100%;
+    display: block;
+}
+
+#image-arme,
+#image-bouclier {
+    width: 80px;
+    max-width: 100%;
+    display: block;
+}
+
+#image-bouclier {
+    display: none;
+}
+
+.zone-heros img {
+    display: block;
+}
+
+#image-heros {
+    width: 190px;
+    max-width: 100%;
+}
+
+#image-arme,
+#image-bouclier {
+    width: 70px;
+}
+
+#image-bouclier {
+    display: none;
+}
+
+/* BLOC DRAGON */
+#zone-dragon {
+    display: none;
+    position: relative;
+    min-height: 320px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 90, 90, 0.18);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    background: #241616;
+}
+
+#image-dragon {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: 33% 27%;
+}
+
+/* voile sombre léger pour mieux lire la barre */
+#zone-dragon::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.35) 0%,
+        rgba(0, 0, 0, 0.15) 35%,
+        rgba(0, 0, 0, 0.35) 100%
+    );
+    pointer-events: none;
+}
+
+.barre-vie-conteneur {
+    position: absolute;
+
+    bottom: 20px; /* 👈 au lieu de top */
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+    width: 85%;
+    max-width: 460px;
+    height: 28px;
+}
+
+.barre-vie-dragon {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff3131 0%, #ff6b6b 100%);
+    transition: width 0.8s ease;
+}
+
+/* ZONE ACTION */
+.zone-action {
+    margin-top: auto;
+}
+
+#bouton-attaquer {
+    display: none;
+    background: linear-gradient(135deg, #6d1c10 0%, #d35400 100%);
+    box-shadow: 0 8px 20px rgba(211, 84, 0, 0.28);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .jeu {
+        flex-direction: column;
+    }
+
+    .panneau,
+    .arene {
+        min-height: auto;
+    }
+}

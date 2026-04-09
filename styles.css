@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #1f1b24;
+    color: white;
+    padding: 20px;
+}
+
+/* STRUCTURE */
+.jeu {
+    display: flex;
+    gap: 20px;
+}
+
+.panneau,
+.arene {
+    flex: 1;
+    background: #2d2633;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* TITRES */
+.titre-section {
+    margin-bottom: 20px;
+}
+
+/* FORMULAIRE */
+.formulaire-heros {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+}
+
+.champ label {
+    margin-bottom: 5px;
+}
+
+.champ input,
+.champ select {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* BOUTON */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #8b1e1e;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+.zone-heros {
+    margin-top: 20px;
+    padding: 20px;
+    background: #3a3144;
+    border-radius: 10px;
+    text-align: center;
+
+    /* aura par défaut */
+    box-shadow: 0 0 20px #8000ff;
+}
+
+.zone-heros img {
+    display: block;
+    margin: 10px auto;
+}
+
+#image-heros {
+    width: 150px;
+}
+
+#image-arme,
+#image-bouclier {
+    width: 60px;
+}
+
+/* caché au départ */
+#image-bouclier {
+    display: none;
+}
+#zone-dragon {
+    display: none;
+}
+
+#bouton-attaquer {
+    display: none;
+}
+
+.barre-vie-conteneur{
+    width:100%;
+    height: 20px;
+    background-color: #555;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.barre-vie-dragon {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    transition: width 1s;
+
+}

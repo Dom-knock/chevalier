@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>L'arène du Chevalier-Dragon</title>
+</head>
+<body>
+    <header>
+        <h1>L'arène du Chevalier-Dragon</h1>
+    </header>
+
+    <main>
+        <section id="jeu" class="jeu">
+            <!-- section panneau de control -->
+            <section id="panneau-controle" class="panneau">
+                <h2 class="titre-section">Panneau de contrôle</h2>
+                <!-- formulaire -->
+                <form id="formulaire-heros" class="formulaire-heros">
+                    <!-- hero -->
+                    <div class="champ">
+                        <label for="nom-heros">Nom du héros</label>
+                        <input type="text" id="nom-heros" placeholder="Entrez un nom">
+                        <p id="erreur-nom"></p>
+                    </div>
+                    <!-- classe -->
+                    <div class="champ">
+                        <label for="classe-heros">Classe</label>
+                        <select id="classe-heros">
+                            <option value="guerrier">Guerrier</option>
+                            <option value="mage">Mage</option>
+                            <option value="archer">Archer</option>
+                        </select>
+                    </div>
+                    <!-- aura -->
+                    <div class="champ aura">
+                        <label for="couleur-aura">Énergie magique</label>
+                        <input type="color" id="couleur-aura" value="#8000ff">
+                    </div>
+                    <!-- puissance -->
+                    <div class="champ">
+                        <label for="puissance">Puissance</label>
+                        <input type="range" id="puissance" min="10" max="100" value="10">
+                        <span id="valeur-puissance">10</span>
+                    </div>
+                    <!-- choix bouclier -->
+                    <div class="champ checkbox">
+                        <label>
+                            <input type="checkbox" id="bouclier">
+                            Porter un bouclier ?
+                        </label>
+                    </div>
+                    <!-- bouton lancer attaque -->
+                    <div class="champ">
+                        <button type="submit">Lancer l'attaque !</button>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- section arene -->
+            <section id="arene" class="arene">
+                <h2 id="nom-affiche-heros">Héros inconnu</h2>
+                <!-- partie hero -->
+                <div class="zone-heros">
+                    <div class="equipement-gauche">
+                        <img id="image-arme" src="images/epee.png" alt="Arme du héros">
+                    </div>
+                    <!-- image hero -->
+                    <div class="hero-centre">
+                        <img id="image-heros" src="images/guerrier.png" alt="Héros guerrier">
+                    </div>
+                    <!-- equipement -->
+                    <div class="equipement-droite">
+                        <img id="image-bouclier" src="images/bouclier.png" alt="Bouclier du héros">
+                    </div>
+                </div>
+
+                <!-- partie dragon -->
+                <div id="zone-dragon" class="zone-dragon">
+                    <div class="barre-vie-conteneur">
+                        <div id="barre-vie-dragon" class="barre-vie-dragon"></div>
+                    </div>
+
+                    <img id="image-dragon" src="images/dragon.png" alt="Dragon ennemi">
+                </div>
+
+                <!-- bouton attaque -->
+                <div class="zone-action">
+                    <button id="bouton-attaquer" type="button">Attaquer</button>
+                </div>
+
+                <!-- partie recompense -->
+                <section id="zone-recompense" class="zone-recompense">
+                    <h3>Butin de victoire</h3>
+
+                    <p id="texte-recompense">Objet trouvé : aucun</p>
+
+                    <div class="actions-recompense">
+                        <button id="bouton-ajouter-recompense" type="button">Ajouter à l'inventaire</button>
+                    </div>
+                    <!-- partie inventaire -->
+                    <h3>Inventaire</h3>
+                    <ul id="liste-inventaire"></ul>
+
+                    <p id="compteur-or">Pièces d'or : 0</p>
+                </section>
+            </section>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
